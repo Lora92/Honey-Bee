@@ -1,0 +1,479 @@
+body {
+  margin: 0;
+  font-family: "Raleway", sans-serif;
+  color: #112242;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  height: 50px;
+  padding: 0 8vw;
+  font-weight: 500;
+  box-shadow: 0 2px 6px -2px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.logo {
+  margin-right: 2vw;
+  height: 100%;
+  max-height: 20px;
+}
+.logo:hover {
+  cursor: pointer;
+}
+
+.logo a:hover:after {
+  transform: scale(0);
+}
+
+.links-1 {
+  display: flex;
+  gap: clamp(20px, 3vw, 40px);
+  font-size: clamp(12px, 1.5vw, 18px);
+}
+
+.links-2 {
+  display: flex;
+  gap: clamp(20px, 4vw, 80px);
+  margin-left: auto;
+  padding-left: 20px;
+  font-size: clamp(12px, 1.5vw, 18px);
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+  position: relative;
+  color: #112242;
+}
+
+a:visited {
+  color: #112242;
+}
+
+a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 1px;
+  background-color: #112242;
+
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+a:hover::after {
+  transform: scaleX(1);
+}
+
+.about {
+  background-color: #eaf4ff;
+  padding: 20px 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#about-img {
+  height: 100%;
+  max-height: 400px;
+}
+
+.about-text {
+  padding-left: 50px;
+  padding-right: 50px;
+  line-height: 1.8;
+}
+
+.about-2 {
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-2 p {
+  line-height: 1.8;
+  max-width: 800px;
+  min-width: 200px;
+  text-align: center;
+}
+
+.proteins,
+.isotonics,
+.gels {
+  display: flex;
+  flex-direction: column;
+  padding: 0 100px;
+}
+
+.proteins h4,
+.isotonics h4,
+.gels h4 {
+  font-weight: 500;
+}
+
+.protein-taste,
+.isotonics-taste {
+  padding: 60px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.protein-taste h4,
+.isotonics-taste h4 {
+  font-weight: 500;
+}
+
+.taste-imgs {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-top: 30px;
+}
+
+.taste-imgs img {
+  width: 300px;
+  height: 300px;
+}
+
+.gels-taste {
+  padding: 60px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.gels-taste h4 {
+  font-weight: 500;
+  padding-bottom: 50px;
+}
+
+.gels-taste-imgs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gels-taste-imgs img {
+  padding: 20px;
+}
+
+.gels-taste-imgs p {
+  padding-left: 40px;
+}
+
+.gels-taste-container > p:last-of-type {
+  padding: 20px;
+  text-align: center;
+}
+
+.end-section {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact h1 {
+  font-weight: 500;
+  text-align: center;
+}
+
+.contact h2 {
+  font-weight: 400;
+}
+
+.social-media {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 40px;
+  gap: 40px;
+}
+
+#logo {
+  height: 50px;
+  width: 50px;
+  margin-right: 0;
+}
+
+#logo:hover {
+  cursor: pointer;
+}
+
+.contact-logo {
+  padding-top: 20px;
+  height: 100%;
+  max-height: 40px;
+}
+
+.info-circle {
+  background-color: #c9dff8;
+  border-radius: 50%;
+  max-width: 500px;
+  max-height: 500px;
+  min-width: 475px;
+  min-height: 475px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.info-circle p {
+  width: 400px;
+}
+
+@media (min-width: 585px) {
+  .links-1 {
+    padding-left: 20px;
+    font-size: clamp(14px, 1.5vw, 18px);
+    gap: 30px;
+  }
+
+  .links-2 {
+    font-size: clamp(14px, 1.5vw, 18px);
+  }
+
+  .info-circle {
+    width: 500px;
+    height: 500px;
+  }
+}
+/*////////////DESKTOP/////////////*/
+
+@media (min-width: 900px) {
+  .navbar {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    padding: 0 8vw;
+    font-weight: 500;
+    box-shadow: 0 2px 6px -2px rgba(0, 0, 0, 0.2);
+    position: relative;
+  }
+
+  .logo {
+    margin-right: 4vw;
+    height: 100%;
+    max-height: 30px;
+  }
+
+  .links-1 {
+    display: flex;
+    gap: 80px;
+  }
+
+  .links-2 {
+    display: flex;
+    gap: clamp(20px, 4vw, 80px);
+    margin-left: auto;
+  }
+
+  a {
+    cursor: pointer;
+    position: relative;
+    text-decoration: none;
+  }
+
+  a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 1px;
+    background-color: #112242;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+  }
+
+  a:hover::after {
+    transform: scaleX(1);
+  }
+
+  .about {
+    background-color: #eaf4ff;
+    padding: 20px 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+  }
+
+  #about-img {
+    height: 100%;
+    max-height: 400px;
+  }
+
+  .about-text {
+    padding-left: 50px;
+    width: 700px;
+    line-height: 1.8;
+  }
+
+  .about-2 {
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .about-2 p {
+    line-height: 1.8;
+    max-width: 800px;
+    min-width: 200px;
+    text-align: center;
+  }
+
+  .proteins {
+    display: flex;
+    flex-direction: column;
+    padding: 0 100px;
+  }
+
+  .proteins h4 {
+    font-weight: 500;
+  }
+
+  .protein-taste {
+    padding: 60px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .protein-taste h4 {
+    font-weight: 500;
+  }
+
+  .taste-imgs {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    padding-top: 30px;
+  }
+
+  .taste-imgs img {
+    width: 350px;
+    height: 350px;
+  }
+
+  .isotonics h2 {
+    padding-right: 60px;
+  }
+
+  .gels-taste {
+    padding: 60px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .gels-taste-container > p:last-of-type {
+    padding-top: 20px;
+    text-align: center;
+  }
+
+  .gels-taste h4 {
+    font-weight: 500;
+    padding-bottom: 50px;
+  }
+
+  .gels-taste-imgs {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .gels-taste-imgs img {
+    padding: 20px;
+  }
+
+  .gels-taste-imgs p {
+    padding: 40px;
+  }
+
+  .end-section {
+    padding: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+  }
+
+  .contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .contact h1 {
+    font-weight: 500;
+  }
+
+  .contact h2 {
+    font-weight: 400;
+  }
+
+  .social-media {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 40px;
+    gap: 40px;
+  }
+
+  #logo {
+    height: 50px;
+    width: 50px;
+    margin-right: 0;
+  }
+
+  #logo:hover {
+    cursor: pointer;
+  }
+
+  .contact-logo {
+    padding-top: 20px;
+    height: 100%;
+    max-height: 40px;
+  }
+
+  .info-circle {
+    background-color: #c9dff8;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .info-circle p {
+    width: 400px;
+  }
+}
